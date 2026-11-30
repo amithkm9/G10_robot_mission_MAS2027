@@ -1,0 +1,11 @@
+[project]
+name = "g10-robot-mission"
+version = "0.1.0"
+description = "Group 10 - Self-organization of robots in a hostile environment (MAS 2026-2027), step 1"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mesa[rec]>=3.5.4",
+    "solara>=1.66.3",
+]
